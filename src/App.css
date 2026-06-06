@@ -1,0 +1,45 @@
+:root {
+  /* --color-primary: #2050e4;
+  --color-primary-hover: #0079FF;
+  --color-background: #FFFDEA;
+  --color-bg-hover: rgba(245, 200, 87, 0.3);
+  --color-text: #1f2937; */
+
+  --main-blue: #004aad;
+  --card-blue: #004aad;
+  --card-blue-lt: rgba(94, 216, 222, 0.2);
+  --card-orange: #f59f00;
+  --card-orange-lt:#ffefd2;
+  --card-red: #d63939;
+  --card-red-lt:#f1dfdf;
+  --card-purple: #ae3ec9;
+  --card-purple-lt:#faf4fc;
+  --card-turq: #18a78c;
+  --card-turq-lt:#e7faf6;
+  --card-green: #2fb344;
+  --card-green-lt:#e8ffeb;
+
+
+
+
+  --main-color: #e9ebed;
+  --main-soft: #c5c5c6;
+  --main-ultrasoft: #F2EBFF;
+  --main-hard: #245166;
+  --secondary-color: #ffffff;
+  --secondary-soft: #32629d;
+
+  
+  --black-color: #090807;
+  --variation-color: #555f88;
+  --white-color: #ffffff;
+  --plumb-soft: #f4f4f9;
+
+  /* --base-clr: #11121a;
+  --line-clr: #42434a;
+  --hover-clr: #222533;
+  --text-clr: #e6e6ef;
+  --accent-clr: #5e63ff;
+  --secondary-text-clr: #b0b3c1; */
+
+}
