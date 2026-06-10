@@ -72,6 +72,12 @@ const Home = () => {
                 ],
       items_day: [
         {
+            id: 0,
+            Hora: "",
+            total: 0,
+            acc: 0
+        },
+        {
             id: 1,
             Hora: "Lunes",
             total: 60,
@@ -112,11 +118,13 @@ const Home = () => {
             Hora: "Domingo",
             total: 2,
             acc: 332
-        }
+        },
+        
                 ],
-      target: 80,
+      target: 100,
       target_week: 400,
-      produced: 60
+      produced: 20
+    
     }
 
   const card_2 = 
