@@ -21,7 +21,7 @@ const Card = ({title, model, items,items_p, target, produced, target_week}) => {
             {!flipped && (
                 <>
                 
-                    <FrontCard title={title} model={model} items={items} />
+                    <FrontCard title={title} model={model} items={items} target={target} produced={produced} />
                 
                 </>
             )}

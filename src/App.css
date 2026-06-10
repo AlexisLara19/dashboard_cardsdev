@@ -35,6 +35,40 @@
   --white-color: #ffffff;
   --plumb-soft: #f4f4f9;
 
+
+  /* Chart Colors */
+
+  --chart-bar-color:rgba(242,156,80, 0.6);  
+  --chart-bar1-color: rgba(242,156,80, 1);  
+
+  --chart-line-color: rgba(118, 99, 242, 1);
+  --chart-background-color:rgba(118, 99, 242, 0.2);
+  --chart-line1-color:rgba(57,191,129, 0.9);
+  
+  
+  --chart-x-axis-color:rgba(189, 185, 185, 0.8);
+  --chart-y-axis-color:rgba(242,156,80, 1);
+  --chart-y1-axis-color:rgba(118, 99, 242, 1);
+
+  --chart-text-color:rgba(88, 88, 89, 0.7);
+  --chart-grid-color:rgba(189, 185, 185, 0.6);
+
+
+  /* --chart-bar-color:rgba(255, 99, 132, 0.5); */
+  /* --chart-bar-color:rgba(235, 39, 28, 0.9);
+  --chart-bar1-color:rgb(235, 39, 28);  
+  --chart-line-color: rgba(66, 87, 107, 0.9);
+  --chart-line1-color:rgba(0,242,100, 0.9);
+  
+  --chart-background-color:rgba(133, 187, 243, 0.2);
+  --chart-grid-color:rgba(189, 185, 185, 0.6);
+
+  --chart-x-axis-color:rgba(189, 185, 185, 0.8);
+  --chart-y-axis-color:rgba(189, 185, 185, 0.8);
+  --chart-y1-axis-color:rgba(66, 87, 107, 0.9);
+
+  --chart-text-color:rgba(88, 88, 89, 0.7); */
+
   /* --base-clr: #11121a;
   --line-clr: #42434a;
   --hover-clr: #222533;
